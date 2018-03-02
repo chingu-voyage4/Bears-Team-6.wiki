@@ -29,4 +29,5 @@
 * tests are failing
 * not tested code was refactored
 * coverage dropped below 50% _(except cases when there were no 50% coverage yet)_
-_(all other cases should be fixed continiously)_
+
+_(all other mistakes should be fixed continiously during work)_

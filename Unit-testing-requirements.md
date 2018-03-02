@@ -15,7 +15,7 @@
 * but not for branches and lines.
 * coverage should be between 50 and 90 %
 
-## Healh
+## Health
 * tests should never fail, 
 * should never be commented out,
 * but can be left "skipped" for some time.

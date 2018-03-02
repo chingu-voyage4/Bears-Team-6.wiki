@@ -1,4 +1,4 @@
-## What to cover: 
+## What to cover (React): 
 
 * component snapshots (conditional rendering situations also),
 * component event handlers (props to have been called, or actions to be dispatched),
